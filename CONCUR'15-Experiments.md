@@ -26,6 +26,7 @@ Front-end working examples
 + fib_bench_true_join.c 
 + lamport.c
 + peterson_true-unreach-call.c
++ szymanski.c
 
 Missing:
 + indexer.c

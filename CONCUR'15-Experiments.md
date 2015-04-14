@@ -18,5 +18,5 @@ The front-end is composed of two stages:
   *  Computes the independence relation based on Read Write sets.
 
 File      Front-end    Converter    Ad-hoc Validation (Execute)
-apr_1.c   N            N            N
-apr_2.c   N  
++ apr_1.c   N            N            N
++ apr_2.c   N  

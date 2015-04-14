@@ -17,6 +17,10 @@ The front-end is composed of two stages:
   *  Converts the restricted simple-c AST to the model of computation.
   *  Computes the independence relation based on Read Write sets.
 
-+ File      Front-end    Converter    Ad-hoc Validation (Execute)
-+ apr_1.c   N            N            N
-+ apr_2.c   N  
+Front-end working examples
++ dekker.c
++ example1-spin08.c
++ fib_bench_false.c
++ fib_bench_false_join.c
++ fib_bench_true.c
++ fib_bench_true_join.c 

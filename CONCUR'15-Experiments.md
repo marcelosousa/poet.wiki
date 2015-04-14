@@ -28,6 +28,6 @@ Front-end working examples
 + peterson_true-unreach-call.c
 + szymanski.c
 + indexer.c
++ parker.c
 
 Missing:
-+ parker.c

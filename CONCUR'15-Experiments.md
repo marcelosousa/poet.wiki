@@ -27,7 +27,7 @@ Front-end working examples
 + lamport.c
 + peterson_true-unreach-call.c
 + szymanski.c
++ indexer.c
 
 Missing:
-+ indexer.c
 + parker.c

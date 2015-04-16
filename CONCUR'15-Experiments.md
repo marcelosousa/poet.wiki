@@ -18,13 +18,13 @@ The front-end is composed of two stages:
   *  Computes the independence relation based on Read Write sets.
 
 Front-end working examples
-+ dekker.c
++ dekker.c (explore)
 + example1-spin08.c
 + fib_bench_false.c
 + fib_bench_false_join.c
 + fib_bench_true.c
 + fib_bench_true_join.c 
-+ lamport.c
++ lamport.c (explore)
 + peterson_true-unreach-call.c
 + szymanski.c
 + indexer.c
